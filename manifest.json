@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Boosty Loop",
+  "version": "0.1.12",
+  "description": "Добавляет переключатель повтора в меню настроек видеоплеера Boosty.",
+  "content_scripts": [
+    {
+      "matches": ["https://boosty.to/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "permissions": [],
+  "host_permissions": ["https://boosty.to/*", "https://*.okcdn.ru/*"]
+}
