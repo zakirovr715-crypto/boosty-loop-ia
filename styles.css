@@ -1,0 +1,32 @@
+/* Boosty Loop 0.1.12 — compact native-sized row, full label visible. */
+.boosty-loop-setting[data-boosty-loop-ui="1"] {
+  -webkit-appearance: none !important; appearance: none !important;
+  box-sizing: border-box !important; display: flex !important;
+  align-items: center !important; gap: 9px !important; width: 100% !important;
+  min-height: 58px !important; margin: 0 !important; padding: 10px 16px !important;
+  border: 0 !important; border-radius: 0 !important; background: transparent !important;
+  color: #f2f2f2 !important; font: inherit !important; font-size: 15px !important;
+  line-height: 1.2 !important; text-align: left !important; white-space: nowrap !important;
+  cursor: pointer !important; touch-action: manipulation !important;
+}
+.boosty-loop-setting .boosty-loop-icon {
+  display: inline-flex !important; align-items: center !important;
+  justify-content: center !important; width: 26px !important; height: 28px !important;
+  flex: 0 0 26px !important; font-size: 25px !important; line-height: 1 !important;
+  color: #c8c8c8 !important;
+}
+.boosty-loop-setting .boosty-loop-label {
+  display: block !important; flex: 1 1 auto !important; min-width: 0 !important;
+  overflow: hidden !important; text-overflow: ellipsis !important; white-space: nowrap !important;
+  font-size: 15px !important; line-height: 1.2 !important; color: #f2f2f2 !important;
+}
+.boosty-loop-setting .boosty-loop-switch {
+  display: inline-flex !important; align-items: center !important; width: 40px !important;
+  height: 24px !important; flex: 0 0 40px !important; margin-left: auto !important;
+  padding: 3px !important; box-sizing: border-box !important; border-radius: 20px !important;
+  background: #666 !important; pointer-events: none !important;
+}
+.boosty-loop-setting .boosty-loop-switch i {
+  display: block !important; width: 18px !important; height: 18px !important;
+  flex: 0 0 18px !important; border-radius: 50% !important; background: #fff !important;
+}
